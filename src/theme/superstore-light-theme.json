@@ -1,0 +1,41 @@
+{
+  "name": "Superstore Light",
+  "dataColors": ["#0E7C86", "#667085", "#98A2B3", "#D0D5DD", "#12B76A", "#E5484D", "#1D2433", "#5FB3BA"],
+  "background": "#FFFFFF",
+  "foreground": "#1D2433",
+  "tableAccent": "#0E7C86",
+  "good": "#12B76A",
+  "neutral": "#98A2B3",
+  "bad": "#E5484D",
+  "maximum": "#0E7C86",
+  "center": "#D0D5DD",
+  "minimum": "#F6F7F9",
+  "textClasses": {
+    "title": { "fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#1D2433" },
+    "header": { "fontFace": "Segoe UI Semibold", "fontSize": 11, "color": "#1D2433" },
+    "label": { "fontFace": "Segoe UI", "fontSize": 9, "color": "#667085" },
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 22, "color": "#1D2433" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#E4E7EC" } }, "radius": 10 }],
+        "title": [{ "fontColor": { "solid": { "color": "#1D2433" } } }],
+        "visualHeader": [{ "foreground": { "solid": { "color": "#667085" } } }],
+        "valueAxis": [{ "gridlineColor": { "solid": { "color": "#E4E7EC" } }, "labelColor": { "solid": { "color": "#667085" } } }],
+        "categoryAxis": [{ "labelColor": { "solid": { "color": "#667085" } } }],
+        "legend": [{ "labelColor": { "solid": { "color": "#667085" } } }]
+      }
+    },
+    "page": {
+      "*": { "background": [{ "color": { "solid": { "color": "#F6F7F9" } }, "transparency": 0 }] }
+    },
+    "card": {
+      "*": { "labels": [{ "color": { "solid": { "color": "#1D2433" } } }], "categoryLabels": [{ "color": { "solid": { "color": "#667085" } } }] }
+    },
+    "tableEx": {
+      "*": { "columnHeaders": [{ "fontColor": { "solid": { "color": "#FFFFFF" } }, "backColor": { "solid": { "color": "#0E7C86" } } }] }
+    }
+  }
+}
